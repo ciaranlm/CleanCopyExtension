@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "PasteToClean",
+  "version": "0.3.1",
+  "description": "Clean selected text (or clipboard) and copy it back.",
+  "action": { "default_popup": "popup.html" },
+  "permissions": ["clipboardRead", "clipboardWrite", "activeTab", "scripting"]
+}
