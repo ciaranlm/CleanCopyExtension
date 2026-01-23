@@ -4,7 +4,10 @@ const btnClear = document.getElementById("clear");
 const preserve = document.getElementById("preserve");
 const status = document.getElementById("status");
 const out = document.getElementById("out");
+const outWrap = document.getElementById("outWrap");
 const dot = document.getElementById("dot");
+const hint = document.getElementById("hint");
+const hintDefault = hint?.textContent ?? "";
 
 
 function setStatus(msg, tone = "neutral") {
@@ -22,6 +25,12 @@ function setOutput(text) {
   const has = Boolean(out.value.trim());
   btnCopy.disabled = !has;
   btnClear.disabled = !has;
+  if (outWrap) {
+    outWrap.style.display = has ? "block" : "none";
+  }
+  if (hint) {
+    hint.textContent = has ? hintDefault : "Select text or copy, then Clean.";
+  }
 }
 
 async function getActiveTabId() {
