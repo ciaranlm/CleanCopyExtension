@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PasteToClean",
-  "version": "1.0.0",
+  "version": "2",
   "description": "Clean messy pasted text instantly. Fix line breaks, spacing, and formatting noise.",
 
   "action": {
