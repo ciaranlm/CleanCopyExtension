@@ -177,6 +177,10 @@
         box-shadow: 0 0 0 4px var(--ring);
       }
 
+      #outWrap {
+        display: none;
+      }
+
       .status {
         margin-top: 10px;
         font-size: 12px;
@@ -233,13 +237,15 @@
         <button id="clear" class="btn secondary" disabled>Clear</button>
       </div>
 
-      <textarea id="out" placeholder="Cleaned text will appear here…" readonly></textarea>
+      <div id="outWrap">
+        <textarea id="out" placeholder="Cleaned text will appear here…" readonly></textarea>
+      </div>
 
       <div class="status">
         <span id="dot" class="dot"></span>
         <span id="status">Ready</span>
       </div>
-      <div class="hint">Tip: PDFs often need Ctrl/Cmd+C first.</div>
+      <div id="hint" class="hint">Tip: PDFs often need Ctrl/Cmd+C first.</div>
 
       <script type="module" src="./popup.js"></script>
     </div>
