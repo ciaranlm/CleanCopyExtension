@@ -1,0 +1,13 @@
+{
+  "name": "clean-copy-extension",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local Tailwind build pipeline for the extension popup.",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i ./styles/tailwind.css -o ./popup.css",
+    "dev": "tailwindcss -c tailwind.config.js -i ./styles/tailwind.css -o ./popup.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.14"
+  }
+}

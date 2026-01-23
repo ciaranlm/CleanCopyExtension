@@ -14,10 +14,11 @@ function setStatus(msg, tone = "neutral") {
   status.textContent = msg;
 
   if (!dot) return;
-  dot.classList.remove("good", "bad");
+  dot.classList.remove("bg-emerald-500", "bg-red-500", "bg-gray-400");
 
-  if (tone === "good") dot.classList.add("good");
-  if (tone === "bad") dot.classList.add("bad");
+  if (tone === "good") dot.classList.add("bg-emerald-500");
+  if (tone === "bad") dot.classList.add("bg-red-500");
+  if (tone === "neutral") dot.classList.add("bg-gray-400");
 }
 
 function setOutput(text) {
@@ -26,7 +27,7 @@ function setOutput(text) {
   btnCopy.disabled = !has;
   btnClear.disabled = !has;
   if (outWrap) {
-    outWrap.style.display = has ? "block" : "none";
+    outWrap.classList.toggle("hidden", !has);
   }
   if (hint) {
     hint.textContent = has ? hintDefault : "Select text or copy, then Clean.";
